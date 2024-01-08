@@ -116,7 +116,7 @@ Welcome to the The-Factory wiki!
 
 
 
-2. מפעל לייצור סופגניות -
+2. מפעל לייצור סופגניות - נמצא ב appstore
 
 ![WhatsApp Image 2024-01-08 at 23 11 19_bd80157a](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/770dcad1-febf-4ede-9955-c625b35fdf1d)
 
