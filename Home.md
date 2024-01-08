@@ -1,10 +1,8 @@
-Welcome to the The-Factory wiki!
-
-
 
 <div dir='rtl' lang='he'>
 
-# כותרת ראשית: TheFactory
+# The Factory
+# סלוגן: 
 מכשולים ואתגרים, עם מעברים יצירתיים - המפעל לא יתפקד בלעדיך!
 
 ****
