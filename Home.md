@@ -116,9 +116,14 @@ Welcome to the The-Factory wiki!
 
 
 
-2. מפעל לייצור סופגניות - נמצא ב appstore
+2. מפעל לייצור סופגניות - נמצא ב AppStore
 
 ![WhatsApp Image 2024-01-08 at 23 11 19_bd80157a](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/770dcad1-febf-4ede-9955-c625b35fdf1d)
+
+3. my tiny tower - נמצא בחנות play
+
+![WhatsApp Image 2024-01-08 at 23 15 23_8abd22fa](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/aff59132-08bd-4085-8043-2cae93bb2846)
+
 
 
 * שימו קישור וצילום-מסך להמחשה.
