@@ -110,6 +110,17 @@ Welcome to the The-Factory wiki!
 
 זהו את שלושת המשחקים הדומים ביותר. לגבי כל אחד מהם:
 
+1. בן האש ובת המים - https://games.yo-yoo.co.il/games_play.php?game=1836
+
+![בן האש ובת המים](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/cb096fe0-2767-452d-b3c0-ee8f1791b360)
+
+
+
+2. מפעל לייצור סופגניות -
+
+![WhatsApp Image 2024-01-08 at 23 11 19_bd80157a](https://github.com/MHA-FinalProject/The-Factory/assets/118104946/770dcad1-febf-4ede-9955-c625b35fdf1d)
+
+
 * שימו קישור וצילום-מסך להמחשה.
 * הסבירו מה תעשו כדי שהמשחק שלכם יהיה שונה/מקורי/מיוחד/טוב יותר מהמתחרים?  מדוע שחקנים יעדיפו דווקא את המשחק שלכם?
 
